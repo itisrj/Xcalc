@@ -1,0 +1,60 @@
+# Python-specific files
+__pycache__/           # Compiled Python bytecode
+*.pyc                  # Compiled Python files
+*.pyo                  # Optimized Python files
+*.pyd                  # Python dynamic modules
+.Python                # Python environment marker
+pip-log.txt            # Pip installation logs
+pip-wheel-metadata/    # Pip wheel metadata
+*.egg-info/            # Setuptools/distutils metadata
+dist/                  # Distribution files
+build/                 # Build directories
+*.egg                  # Python egg files
+
+# Virtual environments
+venv/                  # Virtual environment directory
+env/                   # Common alternative name for virtual env
+.venv/                 # Another common virtual env name
+ENV/                   # Another variation
+
+# IDE and editor files
+.vscode/               # Visual Studio Code settings
+.idea/                 # PyCharm/IntelliJ IDEA settings
+*.sublime-workspace    # Sublime Text workspace files
+*.sublime-project      # Sublime Text project files
+
+# Operating system files
+.DS_Store              # macOS Finder metadata
+Thumbs.db              # Windows thumbnail cache
+
+# Package-specific caches
+*.cache/               # Cache directories (e.g., pytest cache)
+.pytest_cache/         # Pytest cache
+.mypy_cache/           # MyPy type checker cache
+.ruff_cache/           # Ruff linter cache
+
+# Temporary files
+*.bak                  # Backup files
+*.swp                  # Vim swap files
+*.tmp                  # Temporary files
+temp/                  # Temporary directories
+
+# Data and output files
+*.csv                  # Exclude raw data files (unless needed for version control)
+*.json                 # Exclude JSON data files (unless needed)
+*.log                  # Log files
+*.png                  # Generated images (e.g., Matplotlib plot outputs)
+*.jpg                  # Generated images
+*.pdf                  # Generated PDFs (e.g., Matplotlib exports)
+output/                # Directory for output files
+plots/                 # Directory for generated plots
+
+# Sensitive data
+.env                   # Environment variable files
+*.key                  # API keys or credentials
+secrets/               # Directory for sensitive data
+config.ini             # Configuration files with sensitive info
+
+# Packaging and distribution
+*.whl                  # Python wheel files
+*.tar.gz               # Archived distribution files
